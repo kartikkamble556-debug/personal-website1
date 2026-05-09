@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Professional Portfolio</title>
+</head>
+
+<body style="margin:0; font-family:Arial, sans-serif; background:#f4f7fb; color:#222;">
+
+    <header style="background:linear-gradient(135deg,#0f2027,#203a43,#2c5364); color:white; padding:50px 20px; text-align:center;">
+        <h1 style="font-size:42px; margin:0;">Kartik Kamble</h1>
+        <p style="font-size:20px;">MCA Student | Web Developer | Programmer</p>
+        <button onclick="showWelcome()" style="padding:12px 25px; background:#00c6ff; color:white; border:none; border-radius:25px; font-size:16px; cursor:pointer;">
+            Welcome Message
+        </button>
+    </header>
+
+    <nav style="background:#111; padding:15px; text-align:center;">
+        <a href="#about" style="color:white; margin:15px; text-decoration:none;">About</a>
+        <a href="#skills" style="color:white; margin:15px; text-decoration:none;">Skills</a>
+        <a href="#projects" style="color:white; margin:15px; text-decoration:none;">Projects</a>
+        <a href="#contact" style="color:white; margin:15px; text-decoration:none;">Contact</a>
+    </nav>
+
+    <section id="about" style="padding:40px 20px; text-align:center;">
+        <h2 style="color:#2c5364;">About Me</h2>
+        <p style="max-width:800px; margin:auto; font-size:18px; line-height:1.7;">
+            I am a Master of Computer Applications student interested in web development,
+            programming, database management, and software development. I like creating
+            modern, user-friendly and responsive websites.
+        </p>
+    </section>
+
+    <section id="skills" style="background:white; padding:40px 20px; text-align:center;">
+        <h2 style="color:#2c5364;">My Skills</h2>
+
+        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin-top:25px;">
+            <div style="background:#e3f2fd; padding:20px; width:180px; border-radius:12px;">HTML5</div>
+            <div style="background:#e3f2fd; padding:20px; width:180px; border-radius:12px;">CSS3</div>
+            <div style="background:#e3f2fd; padding:20px; width:180px; border-radius:12px;">JavaScript</div>
+            <div style="background:#e3f2fd; padding:20px; width:180px; border-radius:12px;">C#</div>
+            <div style="background:#e3f2fd; padding:20px; width:180px; border-radius:12px;">SQL Server</div>
+            <div style="background:#e3f2fd; padding:20px; width:180px; border-radius:12px;">ASP.NET</div>
+        </div>
+    </section>
+
+    <section id="projects" style="padding:40px 20px; text-align:center;">
+        <h2 style="color:#2c5364;">Projects</h2>
+
+        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:25px; margin-top:25px;">
+            <div style="background:white; width:280px; padding:25px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+                <h3>Student Management System</h3>
+                <p>Web application for managing student records using ASP.NET and SQL Server.</p>
+            </div>
+
+            <div style="background:white; width:280px; padding:25px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+                <h3>Personal Portfolio</h3>
+                <p>Responsive portfolio website created using HTML5, CSS and JavaScript.</p>
+            </div>
+
+            <div style="background:white; width:280px; padding:25px; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,0.1);">
+                <h3>Medical Shop Website</h3>
+                <p>Full-stack website for managing medicines, customers and orders.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background:#203a43; color:white; padding:40px 20px; text-align:center;">
+        <h2>Contact Me</h2>
+        <p>Email: kartikkamble556@gmail.com</p>
+        <p>Location: Kolhapur, Maharashtra</p>
+
+        <button onclick="contactAlert()" style="padding:12px 25px; background:#00c6ff; color:white; border:none; border-radius:25px; font-size:16px; cursor:pointer;">
+            Contact
+        </button>
+    </section>
+
+    <footer style="background:#111; color:white; text-align:center; padding:15px;">
+        <p style="margin:0;">© 2026 Kartik Kamble | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function showWelcome() {
+            alert("Welcome to Kartik Kamble's Professional Portfolio!");
+        }
+
+        function contactAlert() {
+            alert("Thank you for visiting! You can contact me by email.");
+        }
+    </script>
+
+</body>
+</html>
